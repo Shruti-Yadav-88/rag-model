@@ -1,0 +1,5 @@
+pymupdf4llm>=1.28.2
+mistralai>=2.9.2
+sentence-transformers>=5.7.0
+torch>=2.13.0
+numpy>=2.5.2
